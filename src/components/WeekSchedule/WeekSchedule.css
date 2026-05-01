@@ -1,0 +1,82 @@
+.weekSchedule h2{
+    font-size: 40px;
+}
+.weekSchedule_header{
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.weekSchedule_header .total{
+    display: flex;
+    align-items: center;
+    width: 100px;
+    font-size: 35px;
+    justify-content: center;
+    font-weight: bold;
+}
+.weekSchedule_container{
+    gap: 20px;
+    padding: 30px;
+    border: solid;
+    border-radius: 10px;
+    overflow: auto;
+}
+.daySchedule{
+    padding: 15px;
+    border: solid;
+    border-radius: 10px;
+}
+.daySchedule_header{
+    margin-bottom: 10px;
+}
+.daySchedule_header h3{
+    font-size: 30px;
+}
+.daySchedule_header_content{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+}
+.daySchedule_header_content span{
+    padding: 0 10px;
+    border: solid 2px;
+    border-radius: 10px;
+}
+.total{
+    padding: 0 10px;
+    border: solid 2px;
+    border-radius: 10px;
+}
+.daySchedule_body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.daySchedule_body_button{
+    width: 180px;
+    height: 75px;
+    border: solid 3px;
+    font-size: 20px;
+    /* background: none; */
+    letter-spacing: 2px;
+}
+.daySchedule_body_workerLine{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+    border: solid;
+    border-radius: 10px;
+    width: 180px;
+}
+.workerLine_time{
+    width: min-content;
+}
+.workerLine_time input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}

@@ -1,0 +1,16 @@
+.modal-content h2,
+.modal-content p{
+  text-align: center;
+}
+
+.modal-content p{
+  margin: 20px 0;
+}
+
+.modal_buttonContainer{
+  justify-content: space-evenly;
+}
+
+.modal_buttonContainer .btn-danger{
+  background-color: #FF0000;
+}

@@ -1,0 +1,26 @@
+
+  
+  .listWorkers table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  
+  .listWorkers th, .listWorkers td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .listWorkers .listWorkers_editButton, .listWorkers .listWorkers_deleteButton {
+    margin: 5px;
+    padding: 5px 10px;
+  }
+  
+  .listWorkers .listWorkers_editButton:hover, .listWorkers .listWorkers_deleteButton:hover {
+    opacity: 0.8;
+  }
+
+  .createButton{
+    width: 100px;
+    height: 30px;
+  }
